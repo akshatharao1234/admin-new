@@ -1,0 +1,20 @@
+/* 1. Import Tailwind v4 and Nuxt UI */
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* 2. Define your custom color palette */
+@theme {
+  /* This creates 'primary' colors you can use as text-primary-500, bg-primary-600, etc. */
+  --color-brand-50: #f0f9ff;
+  --color-brand-500: #0ea5e9;
+  --color-brand-950: #082f49;
+  
+  /* You can also map specific shades to UI variables */
+  --ui-primary: var(--color-brand-500);
+  --ui-neutral: var(--color-slate-900);
+}
+
+:root {
+  background-color: #0f172a; /* slate-950 */
+  color: white;
+}
